@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>School Games | الألعاب التعليمية</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Tahoma,Arial,sans-serif;
+ background:#f2f6ff;
+ color:#24324a;
+ text-align:center;
+}
+header{
+ background:linear-gradient(135deg,#536dfe,#8e54e9);
+ color:white;
+ padding:35px 15px;
+ border-radius:0 0 30px 30px;
+}
+header h1{font-size:32px;margin:5px}
+header p{font-size:17px}
+.container{max-width:950px;margin:25px auto;padding:15px}
+.welcome{
+ background:white;
+ padding:22px;
+ border-radius:20px;
+ box-shadow:0 4px 15px #0001;
+}
+.games{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ gap:16px;
+ margin-top:22px;
+}
+.game{
+ background:white;
+ border-radius:18px;
+ padding:25px 15px;
+ box-shadow:0 4px 12px #0001;
+}
+.emoji{font-size:45px}
+.game h3{margin:10px}
+.game p{color:#68758a}
+button{
+ background:#536dfe;
+ color:white;
+ border:0;
+ border-radius:12px;
+ padding:12px 22px;
+ font-size:16px;
+ cursor:pointer;
+}
+button:hover{background:#4055db}
+footer{padding:25px;color:#68758a}
+</style>
+</head>
+<body>
+
+<header>
+ <h1>🎓 School Games</h1>
+ <p>نتعلم ونلعب ونبدع!</p>
+</header>
+
+<div class="container">
+ <div class="welcome">
+  <h2>🌟 أهلاً بكم في عالم التعلم الممتع 🌟</h2>
+  <p>منصة تعليمية تفاعلية لجميع الطلاب والصفوف والمواد الدراسية.</p>
+  <p>هنا يصبح التعلم لعبة ممتعة!</p>
+ </div>
+
+ <h2>📚 أقسام الألعاب التعليمية</h2>
+
+ <div class="games">
+  <div class="game">
+   <div class="emoji">🔢</div>
+   <h3>الرياضيات</h3>
+   <p>الجمع والطرح والضرب والأرقام.</p>
+   <button onclick="alert('قريباً ستتوفر ألعاب الرياضيات!')">ابدأ اللعب</button>
+  </div>
+
+  <div class="game">
+   <div class="emoji">🔤</div>
+   <h3>اللغة الإنجليزية</h3>
+   <p>الكلمات والحروف والقواعد.</p>
+   <button onclick="alert('قريباً ستتوفر ألعاب اللغة الإنجليزية!')">ابدأ اللعب</button>
+  </div>
+
+  <div class="game">
+   <div class="emoji">📖</div>
+   <h3>اللغة العربية</h3>
+   <p>القراءة والإملاء والقواعد.</p>
+   <button onclick="alert('قريباً ستتوفر ألعاب اللغة العربية!')">ابدأ اللعب</button>
+  </div>
+
+  <div class="game">
+   <div class="emoji">🔬</div>
+   <h3>العلوم</h3>
+   <p>اكتشف وتعلم واختبر معلوماتك.</p>
+   <button onclick="alert('قريباً ستتوفر ألعاب العلوم!')">ابدأ اللعب</button>
+  </div>
+ </div>
+</div>
+
+<footer>
+ جميع الحقوق محفوظة © School Games
+ <p>نتعلم باللعب ❤️</p>
+</footer>
+
+</body>
+</html>
