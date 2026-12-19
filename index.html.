@@ -1,112 +1,130 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>School Games | الألعاب التعليمية</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>School Games</title>
 <style>
 *{box-sizing:border-box}
-body{
- margin:0;
- font-family:Tahoma,Arial,sans-serif;
- background:#f2f6ff;
- color:#24324a;
- text-align:center;
-}
-header{
- background:linear-gradient(135deg,#536dfe,#8e54e9);
- color:white;
- padding:35px 15px;
- border-radius:0 0 30px 30px;
-}
-header h1{font-size:32px;margin:5px}
-header p{font-size:17px}
-.container{max-width:950px;margin:25px auto;padding:15px}
-.welcome{
- background:white;
- padding:22px;
- border-radius:20px;
- box-shadow:0 4px 15px #0001;
-}
-.games{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
- gap:16px;
- margin-top:22px;
-}
-.game{
- background:white;
- border-radius:18px;
- padding:25px 15px;
- box-shadow:0 4px 12px #0001;
-}
-.emoji{font-size:45px}
-.game h3{margin:10px}
-.game p{color:#68758a}
-button{
- background:#536dfe;
- color:white;
- border:0;
- border-radius:12px;
- padding:12px 22px;
- font-size:16px;
- cursor:pointer;
-}
-button:hover{background:#4055db}
+body{margin:0;font-family:Arial,Tahoma;background:#f2f5ff;color:#25345b;text-align:center}
+header{background:linear-gradient(120deg,#536dfe,#a855f7);color:white;padding:35px 15px;border-radius:0 0 28px 28px}
+header h1{font-size:34px;margin:5px}
+header p{font-size:19px}
+main{max-width:950px;margin:auto;padding:20px}
+.welcome,.card,.quiz{background:white;padding:22px;border-radius:20px;margin:18px 0;box-shadow:0 4px 15px #0001}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}
+.card{margin:0}
+.emoji{font-size:48px}
+button{background:#536dfe;color:white;border:0;padding:13px 22px;border-radius:12px;font-size:17px;cursor:pointer;margin:5px}
+button:hover{background:#394fc9}
+input{padding:12px;font-size:20px;width:120px;border:2px solid #aab5d5;border-radius:10px;text-align:center}
+#result{font-size:20px;font-weight:bold;margin:15px}
 footer{padding:25px;color:#68758a}
 </style>
 </head>
 <body>
 
 <header>
- <h1>🎓 School Games</h1>
- <p>نتعلم ونلعب ونبدع!</p>
+<h1>🎓 School Games</h1>
+<p>نتعلم ونلعب ونبدع!</p>
 </header>
 
-<div class="container">
- <div class="welcome">
-  <h2>🌟 أهلاً بكم في عالم التعلم الممتع 🌟</h2>
-  <p>منصة تعليمية تفاعلية لجميع الطلاب والصفوف والمواد الدراسية.</p>
-  <p>هنا يصبح التعلم لعبة ممتعة!</p>
- </div>
+<main>
+<section class="welcome">
+<h2>🌟 أهلاً بكم في عالم التعلم الممتع 🌟</h2>
+<p>منصة تعليمية تفاعلية لجميع الطلاب والمراحل الدراسية.</p>
+<p>هنا يصبح التعلم لعبة ممتعة!</p>
+</section>
 
- <h2>📚 أقسام الألعاب التعليمية</h2>
+<h2>📚 اختاروا المادة التعليمية</h2>
 
- <div class="games">
-  <div class="game">
-   <div class="emoji">🔢</div>
-   <h3>الرياضيات</h3>
-   <p>الجمع والطرح والضرب والأرقام.</p>
-   <button onclick="alert('قريباً ستتوفر ألعاب الرياضيات!')">ابدأ اللعب</button>
-  </div>
-
-  <div class="game">
-   <div class="emoji">🔤</div>
-   <h3>اللغة الإنجليزية</h3>
-   <p>الكلمات والحروف والقواعد.</p>
-   <button onclick="alert('قريباً ستتوفر ألعاب اللغة الإنجليزية!')">ابدأ اللعب</button>
-  </div>
-
-  <div class="game">
-   <div class="emoji">📖</div>
-   <h3>اللغة العربية</h3>
-   <p>القراءة والإملاء والقواعد.</p>
-   <button onclick="alert('قريباً ستتوفر ألعاب اللغة العربية!')">ابدأ اللعب</button>
-  </div>
-
-  <div class="game">
-   <div class="emoji">🔬</div>
-   <h3>العلوم</h3>
-   <p>اكتشف وتعلم واختبر معلوماتك.</p>
-   <button onclick="alert('قريباً ستتوفر ألعاب العلوم!')">ابدأ اللعب</button>
-  </div>
- </div>
+<div class="grid">
+<div class="card">
+<div class="emoji">🔢</div>
+<h3>الرياضيات</h3>
+<p>الجمع والطرح والأرقام</p>
+<button onclick="showMath()">ابدأ اللعب</button>
 </div>
 
+<div class="card">
+<div class="emoji">🔤</div>
+<h3>اللغة الإنجليزية</h3>
+<p>الحروف والكلمات</p>
+<button onclick="showEnglish()">ابدأ اللعب</button>
+</div>
+
+<div class="card">
+<div class="emoji">📖</div>
+<h3>اللغة العربية</h3>
+<p>القراءة والإملاء</p>
+<button onclick="showArabic()">ابدأ اللعب</button>
+</div>
+
+<div class="card">
+<div class="emoji">🔬</div>
+<h3>العلوم</h3>
+<p>اكتشف وتعلم</p>
+<button onclick="showScience()">ابدأ اللعب</button>
+</div>
+</div>
+
+<section class="quiz" id="game">
+<h2>🎮 لعبة الرياضيات</h2>
+<p id="question">كم يساوي 5 + 3 ؟</p>
+<input id="answer" type="number" placeholder="الإجابة">
+<br>
+<button onclick="checkAnswer()">تحقق من الإجابة</button>
+<div id="result"></div>
+<button onclick="newQuestion()">سؤال جديد</button>
+</section>
+
+</main>
+
 <footer>
- جميع الحقوق محفوظة © School Games
- <p>نتعلم باللعب ❤️</p>
+<p>© School Games</p>
+<p>نتعلم باللعب ❤️</p>
 </footer>
+
+<script>
+let a=5,b=3;
+function showMath(){
+document.getElementById("question").innerText="كم يساوي "+a+" + "+b+" ؟";
+document.getElementById("game").scrollIntoView({behavior:"smooth"});
+}
+function checkAnswer(){
+let answer=document.getElementById("answer").value;
+let result=document.getElementById("result");
+if(answer===""){result.innerText="اكتبي الإجابة أولاً";return;}
+if(Number(answer)===a+b){
+result.innerText="🌟 أحسنت! إجابة صحيحة";
+}else{
+result.innerText="حاولي مرة أخرى 💪";
+}
+}
+function newQuestion(){
+a=Math.floor(Math.random()*10)+1;
+b=Math.floor(Math.random()*10)+1;
+document.getElementById("question").innerText="كم يساوي "+a+" + "+b+" ؟";
+document.getElementById("answer").value="";
+document.getElementById("result").innerText="";
+}
+function showEnglish(){
+document.getElementById("question").innerText="What is the meaning of CAT? 🐱";
+document.getElementById("game").scrollIntoView({behavior:"smooth"});
+document.getElementById("result").innerText="CAT = قطة";
+}
+function showArabic(){
+document.getElementById("question").innerText="ما جمع كلمة كتاب؟";
+document.getElementById("game").scrollIntoView({behavior:"smooth"});
+document.getElementById("result").innerText="الإجابة: كتب";
+}
+function showScience(){
+document.getElementById("question").innerText="ما الكوكب الذي نعيش عليه؟";
+document.getElementById("game").scrollIntoView({behavior:"smooth"});
+document.getElementById("result").innerText="الإجابة: كوكب الأرض 🌍";
+}
+</script>
 
 </body>
 </html>
